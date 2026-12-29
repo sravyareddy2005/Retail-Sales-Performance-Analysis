@@ -1,29 +1,33 @@
 # Retail Sales Performance Analysis
 
-## Objective
-Analyze retail sales data and extract useful business insights using Python and NumPy.
+A simple data analysis project to understand retail sales performance using Python and NumPy.
 
-## Technologies
+## Live Demo
+[Click here to view the live dashboard](https://retail-sales-performance-analysis-sqmipvnfnm5qxx3paa6zh7.streamlit.app/)
+
+## Technologies Used
 - Python
 - NumPy
+- Pandas
+- Streamlit
 - Google Colab
 
-## Analysis Performed
-- Total Sales
-- Average Sales
-- Median Sales
+## Features
+- Total Sales Analysis
+- Average and Median Sales
 - Highest and Lowest Sales
-- Standard Deviation
-- Variance
-- Total Quantity Sold
-- Average Quantity per Transaction
-- Maximum Quantity per Transaction
+- Standard Deviation and Variance
+- Quantity Analysis
+- Category-wise Sales
+- Gender-wise Sales
+- Monthly Sales Trends
+- Interactive Dashboard with Filters
 
-## Results
-- Total Sales: ₹456,000
-- Average Sale: ₹456
-- Median Sale: ₹135
-- Highest Sale: ₹2,000
-- Lowest Sale: ₹25
-- Total Quantity Sold: 2,514
-- Average Quantity per Transaction: 2.514
+## Project Objective
+To analyze retail sales data and identify useful business insights through statistical calculations and visualizations.
+
+## How to Run
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
